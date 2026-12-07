@@ -1,0 +1,60 @@
+{
+  "pillar": "Hidden History & Micro-Stories",
+  "title": "Cleopatra and the iPhone",
+  "hook_score": 9,
+  "seed": 482910,
+  "loop_hook": "Cleopatra lived closer to iPhones than pyramids.",
+  "scenes": [
+    {
+      "scene_id": 1,
+      "duration_sec": 2.5,
+      "narration": "Cleopatra lived closer to iPhones than pyramids.",
+      "on_screen_text": "CLEOPATRA VS THE PYRAMIDS",
+      "subject_prompt": "Egyptian queen in profile holding a glowing smartphone, pyramid silhouette behind her"
+    },
+    {
+      "scene_id": 2,
+      "duration_sec": 5.5,
+      "narration": "Your brain crushes ancient history into one blurry box. That blur warps how you judge time.",
+      "on_screen_text": "YOUR BRAIN COMPRESSES TIME",
+      "subject_prompt": "translucent human head with centuries of tiny monuments crammed inside, compressed into a box"
+    },
+    {
+      "scene_id": 3,
+      "duration_sec": 6.0,
+      "narration": "The Great Pyramid was ancient before Cleopatra was even born. Romans toured it like a crumbling museum.",
+      "on_screen_text": "ANCIENT BEFORE HER BIRTH",
+      "subject_prompt": "Roman tourists in togas staring up at a weathered Great Pyramid at dusk"
+    },
+    {
+      "scene_id": 4,
+      "duration_sec": 5.2,
+      "narration": "Woolly mammoths still roamed a remote Arctic island. Meanwhile, Egyptians were stacking the pyramid's stones.",
+      "on_screen_text": "MAMMOTHS STILL WALKED",
+      "subject_prompt": "woolly mammoth walking across a frozen island shoreline under a cold moon"
+    },
+    {
+      "scene_id": 5,
+      "duration_sec": 4.0,
+      "narration": "Oxford University was already teaching students before the Aztec Empire began.",
+      "on_screen_text": "OXFORD BEFORE THE AZTECS",
+      "subject_prompt": "medieval scholar reading by candlelight in a gothic stone library"
+    },
+    {
+      "scene_id": 6,
+      "duration_sec": 5.5,
+      "narration": "Time is not a line in your head. It is a folded accordion of eras.",
+      "on_screen_text": "TIME IS AN ACCORDION",
+      "subject_prompt": "giant folded paper accordion with historical eras printed on each fold, floating in darkness"
+    },
+    {
+      "scene_id": 7,
+      "duration_sec": 3.0,
+      "narration": "Which is exactly why it sounds insane that",
+      "on_screen_text": "NOW REWATCH THE START",
+      "subject_prompt": "hourglass with sand flowing upward, glowing softly"
+    }
+  ],
+  "post_caption": "Your sense of history is quietly lying to you. Which time fact broke your brain?",
+  "hashtags": ["#history", "#cleopatra", "#mindblown", "#didyouknow", "#hiddenhistory"]
+}

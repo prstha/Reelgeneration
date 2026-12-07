@@ -1,0 +1,11 @@
+# Python 3.11 (Kokoro's spaCy dependency does not build on 3.13).
+# On CI, torch is installed first from the CPU-only index; see .github/workflows/daily-reel.yml.
+anthropic>=2.17,<3
+requests>=2.31
+numpy>=1.26
+soundfile>=0.12
+kokoro==0.9.4
+faster-whisper==1.2.1
+google-api-python-client>=2.100
+google-auth>=2.25
+pytest>=8
